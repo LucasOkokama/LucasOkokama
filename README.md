@@ -252,7 +252,7 @@
 <!--START_SECTION:langTime-->
 
 ```rust
-From: 27 October 2024 - To: 19 December 2026
+From: 27 October 2024 - To: 20 December 2026
 
 Total Time: 2,828 hrs 29 mins
 
